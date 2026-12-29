@@ -11,6 +11,7 @@ Snapshot 29/12/2026. Status: o que está no painel, o que é referência e o que
 | projecta-design-intelligence | skill própria | privado | ativa |
 | velocidade-percebida-projecta | skill própria, 9 regras de velocidade percebida | privado | gate obrigatório |
 | design-profissional-anti-ia-projecta | skill própria, método recriado | privado | gate obrigatório |
+| loop-dopamina-projecta | skill própria, retenção em 4 passos (reel @ianagringa) | privado | gate obrigatório |
 | motor-conteudo-projecta / motor-muse-marketing | skills próprias | privado | ativas, publicação só com aprovação |
 | projecta-criativos / gate-qualidade-video | skills próprias | privado | ativas |
 | oil-motion-scroll / scrolltide-ai-studio / componentes-21st | padrões recriados de referências | ver abaixo | skills seguras próprias |

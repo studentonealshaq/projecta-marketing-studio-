@@ -43,3 +43,5 @@ Briefing/Brand Kit → direção de arte declarada (família, grade, escala, ace
 - [ ] Legível no celular sem zoom
 - [ ] Diferente da criação anterior (família/fonte/composição)
 - [ ] Marca só pelo monograma oficial quando for peça Projecta
+
+Toda criação narrativa passa também por `loop-dopamina-projecta` (reel @ianagringa, diretriz Shaq 29/12/2026): apostas (personagem, risco, urgência reais), grande pergunta aberta antes de explicar, finta por contraste sem inventar fato e re-hook abrindo o próximo loop. Peça que entrega tudo no gancho/capa/legenda reprova no gate.
