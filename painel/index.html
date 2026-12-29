@@ -771,6 +771,49 @@ h2{font-size:clamp(36px,7vw,56px);letter-spacing:-.045em;line-height:.98}
 .ed-before figcaption{padding:14px 16px;font-size:14.5px;color:#33332f;border-top:1px solid var(--line)}
 .ed-before figcaption b{display:block;font-size:16px;color:var(--ink)}
 @media(max-width:560px){.nav button{font-size:9.5px;letter-spacing:0;padding:0 1px;overflow:hidden;white-space:nowrap}.nav-inner{width:100%}}
+
+/* ===== REFINO 29/12 — carga cognitiva baixa, mobile primeiro =====
+   Uma ação principal por tela (barra de próximo passo), especificação
+   recolhida atrás de um toque, loop de dopamina visível em 4 numerais,
+   grade/hairline/tipografia mandando. Sem card novo, sem gradiente. */
+html,body{overflow-x:clip}
+img,canvas,video,table{max-width:100%}
+*{min-width:0}
+h1{font-size:clamp(44px,9vw,88px)}
+.loop-strip{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:24px 0 8px;padding:0;border-top:3px solid var(--black)}
+.loop-strip li{padding:12px 12px 10px 0;border-bottom:1px solid var(--line)}
+.loop-strip b{display:block;font-size:12px;letter-spacing:.18em}
+.loop-strip li:nth-child(2) b{color:var(--magenta)}
+.loop-strip span{display:block;font-family:var(--font-title);font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.15;margin:4px 0 2px}
+.loop-strip small{color:var(--muted);font-size:13px;line-height:1.35;display:block}
+.loop-note{color:var(--muted);font-size:14px;margin:0 0 8px;max-width:44em}
+@media(max-width:640px){.loop-strip{grid-template-columns:repeat(2,1fr)}.loop-strip li:nth-child(odd){padding-right:16px}}
+details.ed-more{border-top:1px solid var(--black);margin-top:8px}
+details.ed-more>summary{font-weight:800;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px;list-style:none;flex-wrap:wrap}
+details.ed-more>summary::-webkit-details-marker{display:none}
+details.ed-more>summary span{color:var(--muted);font-weight:500;font-size:14px}
+details.ed-more>summary::after{content:"+";font-size:22px;margin-left:auto}
+details.ed-more[open]>summary::after{content:"–"}
+.next-bar{position:fixed;left:0;right:0;z-index:90;display:flex;align-items:center;gap:14px;
+  bottom:calc(var(--nav-h) + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--off);border-top:2px solid var(--black);padding:10px 18px}
+.next-label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.next-btn{flex:1;background:var(--black);color:var(--white);border:0;border-radius:0;min-height:54px;
+  font-family:var(--font-title);font-weight:800;font-size:17px;letter-spacing:-.01em;padding:12px 18px;text-align:left}
+.next-btn:active{transform:translateY(1px)}
+.next-btn::after{content:" →";color:var(--magenta)}
+@media(min-width:900px){.next-bar{left:auto;right:24px;width:460px;border:2px solid var(--black);bottom:calc(var(--nav-h) + 18px)}}
+.wrap{padding-bottom:calc(var(--nav-h) + 150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.vp-toast{bottom:calc(var(--nav-h) + 92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#msGenerate{min-height:58px;font-size:18px}
+@media(max-width:640px){
+  #msGenerate{width:100%}
+  .nav button{font-size:9.5px;letter-spacing:0;padding-left:1px;padding-right:1px}
+  .ed-audit td{word-break:break-word}
+  .ms-actions .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){.next-btn:active{transform:none}}
+
 </style>
 
 
@@ -788,10 +831,18 @@ h2{font-size:clamp(36px,7vw,56px);letter-spacing:-.045em;line-height:.98}
   <p class="ms-kicker">Criar · Projecta AI + 6 especialistas</p>
   <h1>Criar para<br><span id="msCreateBrand">Projecta</span><span class="dot">.</span></h1>
   <p class="sub">Descreva o resultado. O sistema recupera o Brand Kit, recomenda formato e estratégia e produz 3 propostas realmente diferentes: editorial, comercial e experimental.</p>
+  <ol class="loop-strip" aria-label="Loop de dopamina aplicado a cada proposta">
+    <li><b>01</b><span>Apostas</span><small>o que está em risco</small></li>
+    <li><b>02</b><span>Grande pergunta</span><small>abre, não entrega</small></li>
+    <li><b>03</b><span>Finta</span><small>o contrário do esperado</small></li>
+    <li><b>04</b><span>Re-hook</span><small>revela e abre o próximo</small></li>
+  </ol>
+  <p class="loop-note">Peça que entrega tudo no gancho, na capa ou na legenda reprova na auditoria. Urgência só com fato real no pedido ou no Brand Kit.</p>
   <section class="ed-dir" aria-label="Direção de arte profissional">
     <span class="ed-num">01 / DIREÇÃO ANTES DE GERAR</span>
     <h3>Grade, tipo e um acento.<br>Nada com cara de IA.</h3>
     <div class="ed-grid" aria-hidden="true"><i>01</i><i>02</i><i>03</i><i>04</i><i>05</i><i>06</i><i>07</i><i>08</i><i>09</i><i>10</i><i>11</i><i>12</i></div>
+    <details class="ed-more"><summary>Direção, grade e gate em detalhe <span>recolhido para você criar primeiro</span></summary>
     <dl class="ed-spec">
       <div><dt>Grade</dt><dd>12 colunas, margem de 72px na peça, baseline de 8px, assimetria intencional. Nada flutua sem eixo.</dd></div>
       <div><dt>Escala</dt><dd>88 / 56 / 32 / 20 / 16 / 12 — Inter Tight ExtraBold apertada nos títulos, microtexto funcional.</dd></div>
@@ -800,9 +851,9 @@ h2{font-size:clamp(36px,7vw,56px);letter-spacing:-.045em;line-height:.98}
       <div><dt>Skill ativa</dt><dd><b>design-profissional-anti-ia-projecta</b> — gate do motor de criação, registrada no inventário (105 itens). O repo skillandhq/creative-skills foi auditado e <b>não foi instalado</b>: falhou a checagem de risco e parte das skills envia briefing para servidor externo. Nenhum código dele roda aqui; o método é próprio Projecta.</dd></div>
       <div><dt>Auditoria</dt><dd>Cada proposta é medida na página: overflow, contraste, legibilidade no celular, safe zone e dimensão exata. Falhou, o salvar bloqueia e a correção aparece.</dd></div>
     </dl>
-    <div id="edDirectionLive" role="status"></div>
     <div class="row"><button type="button" class="btn btn-ghost" id="edBeforeBtn">Ver antes × depois do padrão</button></div>
-    <div id="edBeforeOut"></div>
+    <div id="edBeforeOut"></div></details>
+    <div id="edDirectionLive" role="status"></div>
   </section>
   <div class="ms-card">
     <h3>02 · O que você quer?</h3>
@@ -810,7 +861,8 @@ h2{font-size:clamp(36px,7vw,56px);letter-spacing:-.045em;line-height:.98}
     <div class="filters" id="msTypeChips" role="group" aria-label="Tipo de conteúdo"></div>
     <div class="ms-form">
       <div class="full"><label for="msPrompt">Pedido</label>
-      <textarea id="msPrompt" placeholder="Ex.: post para apresentar nosso serviço principal e chamar para o direct"></textarea></div>
+      <textarea id="msPrompt" placeholder="Ex.: post para apresentar nosso serviço principal e chamar para o direct" aria-describedby="msPromptHint"></textarea>
+      <p class="vp-hint" id="msPromptHint" role="status">Um passo só: escreva o resultado em poucas palavras. Tipo, formato e data já vêm no padrão certo.</p></div>
       <details class="vp-adjust" id="msAdjusts">
         <summary>Ajustes opcionais <span class="vp-adjust-note">já vem no padrão certo: hoje, autoridade, formato pelo tipo</span></summary>
         <div class="ms-form">
@@ -1782,6 +1834,10 @@ h2{font-size:clamp(36px,7vw,56px);letter-spacing:-.045em;line-height:.98}
 <div id="hubToast" aria-live="polite"></div>
 </div>
 
+<div class="next-bar" id="nextBar" hidden>
+  <span class="next-label" id="nextLabel">Próximo passo</span>
+  <button type="button" class="next-btn" id="nextBtn">Continuar</button>
+</div>
 <nav class="nav" aria-label="Navegação principal">
   <div class="nav-inner">
     <button type="button" data-nav="inicio" aria-current="page"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg>Início</button>
@@ -8981,7 +9037,7 @@ function slidesFor(type,b,prompt){
 
 /* Auditoria medida (design-profissional-anti-ia-projecta): números calculados
    do canvas e do Brand Kit, nunca nota inventada. Falha bloqueia o salvar. */
-function edAudit(role,b,headline,sub,format,prompt){
+function edAudit(role,b,headline,sub,format,prompt,caption){
   var dims={"4:5":[1080,1350],"1:1":[1080,1080],"9:16":[1080,1920]}[format]||[1080,1350];
   var W=dims[0],H=dims[1],margin=72;
   var bg=role==="Editorial"?"#f4f3ee":role==="Comercial"?b.color:"#000000";
@@ -9002,18 +9058,37 @@ function edAudit(role,b,headline,sub,format,prompt){
   var facts=(headline+" "+sub).match(/\d[\d.,%]*/g)||[];
   var source=(prompt+" "+b.name+" "+(b.products||"")+" "+(b.diff||"")+" "+(b.segment||"")).toLowerCase();
   var invented=facts.filter(function(f){return source.indexOf(f.toLowerCase())<0;});
+  /* loop de dopamina medido: apostas/pergunta/finta/re-hook, sem urgência falsa */
+  var cap=String(caption||""),capLines=cap.split(/\n+/).filter(function(x){return x.trim();});
+  var hook=(capLines[0]||headline||"").trim();
+  var openLoop=/\?/.test(hook);
+  var finta=/n[aã]o [eé][^.]*\.\s*[eé]\s/i.test(cap)||/nem todo mundo/i.test(hook);
+  var rehook=/\?\s*$/.test(cap.trim());
+  var urgencyTerms=["só hoje","so hoje","últimas vagas","ultimas vagas","corre que","imperdível","imperdivel","só até","so ate","vagas limitadas","garanta já","garanta ja"];
+  var urgencySource=(prompt+" "+(b.products||"")+" "+(b.diff||"")+" "+(b.restrictions||"")).toLowerCase();
+  var falseUrgency=urgencyTerms.filter(function(t){
+    return (headline+" "+cap).toLowerCase().indexOf(t)>-1&&urgencySource.indexOf(t)<0;});
+  var hookDeliversAll=hook.length>180||(/\?/.test(hook)===false&&hook.length>120&&/direct|link|compre|garanta/i.test(hook));
   var rows=[
     ["Dimensão exata",W+"×"+H+"px · "+format,true],
     ["Overflow do título",lines+" linha(s) · maior palavra "+Math.round(longest)+"px de "+maxW+"px úteis",!overflow],
     ["Contraste título/fundo",cr.toFixed(2)+":1 (mínimo 3:1 em título grande)",cr>=3],
     ["Legível no celular","título ≈"+headMobile+"px · apoio ≈"+subMobile+"px em tela de 390px",subMobile>=12&&headMobile>=28],
     ["Safe zone","margem "+margin+"px = "+(margin/W*100).toFixed(1)+"% da largura",margin/W>=0.05],
-    ["Fatos travados",invented.length?("número sem fonte no pedido/Brand Kit: "+invented.join(", ")):"nenhum número fora do pedido e do Brand Kit",!invented.length]
+    ["Fatos travados",invented.length?("número sem fonte no pedido/Brand Kit: "+invented.join(", ")):"nenhum número fora do pedido e do Brand Kit",!invented.length],
+    ["Loop 01·02 apostas + grande pergunta",openLoop?("gancho abre pergunta: \u201c"+hook.slice(0,72)+"\u201d"):"gancho sem pergunta aberta — entrega a resposta antes de prender",openLoop],
+    ["Loop 03 finta",finta?"contraste presente na legenda (não é X. É Y)":"sem finta: falta o contrário do esperado",finta],
+    ["Loop 04 re-hook",rehook?"fecha abrindo o próximo loop com pergunta":"fecha sem próximo loop — termina e a pessoa sai",rehook],
+    ["Não entrega tudo no gancho",hookDeliversAll?("gancho com "+hook.length+" caracteres já resolve e chama para ação"):"gancho curto, resposta guardada para o corpo da peça",!hookDeliversAll],
+    ["Urgência só com fato",falseUrgency.length?("urgência sem fato no pedido/Brand Kit: "+falseUrgency.join(", ")):"nenhuma urgência inventada",!falseUrgency.length]
   ];
   var pass=rows.every(function(r){return r[2];});
   var fix=overflow?"Encurte a frase principal ou troque o formato: o título estourou a grade."
     :cr<3?"Troque a cor principal da marca no Brand Kit: contraste abaixo do mínimo."
-    :invented.length?"Remova o número sem fonte ou cadastre o fato no Brand Kit antes de salvar.":"";
+    :invented.length?"Remova o número sem fonte ou cadastre o fato no Brand Kit antes de salvar."
+    :falseUrgency.length?"Tire a urgência ou cadastre o fato real (prazo/vagas) no pedido ou no Brand Kit."
+    :!openLoop?"Reescreva o pedido como tensão/pergunta: o gancho precisa abrir o loop, não entregar a resposta."
+    :!rehook?"Feche a legenda com a próxima pergunta, para o loop continuar.":"";
   var html='<div class="ed-audit"><h5>Auditoria medida · '+(pass?"aprovada":"reprovada")+'</h5><table>'
     +rows.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td><td class="'+(r[2]?"ed-pass":"ed-fail")+'">'+(r[2]?"passa":"falha")+'</td></tr>';}).join("")
     +'</table>'+(fix?'<p class="ed-fix">Correção: '+esc(fix)+'</p>':"")+'</div>';
@@ -9093,7 +9168,7 @@ async function generateProps(){
       return;
     }
     var p=lastProps[i];
-    var audit=edAudit(p.role,b,p.headline,p.sub,format,prompt);p.auditPass=audit.pass;
+    var audit=edAudit(p.role,b,p.headline,p.sub,format,prompt,p.caption);p.auditPass=audit.pass;
     var card=document.createElement("article");
     card.className="ms-prop"+(p.recommended?" vp-recommended":"");
     card.innerHTML='<canvas id="msPropCanvas'+i+'" aria-label="Proposta '+p.role+'"></canvas>'
@@ -9116,7 +9191,7 @@ async function generateProps(){
   }
   if(genCancel){finish("Cancelado com as 3 propostas na tela. Nada foi salvo nem publicado sem você pedir.");return;}
   /* etapa 4 — qualidade conferida com número medido */
-  step(3,"auditoria medida em cada proposta: overflow, contraste, celular, safe zone, dimensão e fatos");
+  step(3,"auditoria medida em cada proposta: overflow, contraste, celular, safe zone, dimensão, fatos e loop de dopamina");
   await VP.frame();
   /* etapa 5 — pronto */
   genLastMs=performance.now()-t0;
@@ -9142,10 +9217,15 @@ function bindProposalCard(card,i){
 function saveProposal(i,btn){
   if(!lastBrief)return;
   var p=lastProps[i],b=brand();
+  if(p.auditPass===false){
+    $("msCreateMsg").textContent="Salvar bloqueado: esta proposta reprovou na auditoria medida. Aplique a correção indicada no card e gere de novo.";
+    if(window.VP)VP.toast("Auditoria reprovada — salvar bloqueado até corrigir.");
+    return;
+  }
   var status=MS.approval.indexOf("aprovação")>-1?"aguardando aprovação":"aprovado";
   var content={id:uid("content"),brandId:b.id,title:p.headline,type:lastBrief.type,
     objective:lastBrief.objective,format:lastBrief.format,date:lastBrief.date,status:status,
-    role:p.role,caption:p.caption,slides:p.slides,prompt:lastBrief.prompt,
+    role:p.role,caption:p.caption,slides:p.slides,prompt:lastBrief.prompt,auditPass:p.auditPass!==false,
     createdAt:new Date().toISOString()};
   MS.contents.unshift(content);
   var oldLabel=btn?btn.textContent:"";
@@ -9179,6 +9259,10 @@ function bindContentActions(root){
   function set(id,status,btn){
     var c=MS.contents.filter(function(x){return x.id===id;})[0];
     if(!c)return;
+    if((status==="aprovado"||status==="publicado")&&c.auditPass===false){
+      if(window.VP)VP.toast("Aprovar bloqueado: peça reprovada na auditoria. Gere corrigida em Criar.");
+      return;
+    }
     if(status==="publicado"&&btn&&btn.dataset.confirm!=="1"){
       btn.dataset.confirm="1";
       btn.textContent="Confirmar: já publiquei na rede";
@@ -9554,5 +9638,97 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 </script>
 
+
+<script>
+/* ===== REFINO 29/12 — um passo por vez =====
+   Barra de próximo passo: uma ação principal por tela, sempre visível.
+   Validação inline do pedido. Nenhum dado novo é guardado. */
+(function(){
+"use strict";
+function $(id){return document.getElementById(id);}
+var bar=$("nextBar"),btn=$("nextBtn"),label=$("nextLabel");
+if(!bar||!btn)return;
+function currentView(){
+  var cur=document.querySelector('[data-nav][aria-current="page"]');
+  if(cur)return cur.getAttribute("data-nav");
+  var mains=document.querySelectorAll("main[id^='view-']");
+  for(var i=0;i<mains.length;i++){if(!mains[i].hidden)return mains[i].id.replace("view-","");}
+  return "";
+}
+function focusEl(id){
+  var el=$(id);if(!el)return;
+  el.scrollIntoView({behavior:"smooth",block:"center"});
+  setTimeout(function(){try{el.focus({preventScroll:true});}catch(e){el.focus();}},350);
+}
+function navTo(view){
+  var b=document.querySelector('[data-nav="'+view+'"]');
+  if(b)b.click();
+}
+var action=null;
+function setNext(text,fn){
+  if(!text){bar.hidden=true;action=null;return;}
+  label.textContent="Próximo passo";
+  btn.textContent=text;action=fn;bar.hidden=false;
+}
+function refresh(){
+  var v=currentView();
+  if(v==="inicio"){
+    setNext("Pedir para a Projecta AI",function(){focusEl("msAsk");});
+  }else if(v==="criar"){
+    var save=document.querySelector("#msPropsOut [data-ms-save]:not([disabled])");
+    var rec=document.querySelector("#msPropsOut .vp-recommended [data-ms-save]:not([disabled])");
+    if(rec||save){
+      setNext("Salvar a proposta recomendada",function(){(rec||save).click();});
+    }else if(document.querySelector("#msPropsOut [data-ms-save][disabled]")){
+      setNext("Corrigir e gerar de novo",function(){focusEl("msPrompt");});
+    }else{
+      setNext("Gerar 3 propostas",function(){
+        var p=$("msPrompt");
+        if(p&&p.value.trim().length<4){focusEl("msPrompt");return;}
+        var g=$("msGenerate");if(g)g.click();
+      });
+    }
+  }else if(v==="planejamento"){
+    setNext("Criar conteúdo para o calendário",function(){navTo("criar");});
+  }else if(v==="clientes"){
+    setNext("Editar o Brand Kit da marca",function(){focusEl("bfName");});
+  }else if(v==="resultados"){
+    setNext("Registrar leitura real",function(){focusEl("mfReach");});
+  }else if(v==="config"){
+    setNext("Voltar e criar",function(){navTo("criar");});
+  }else{
+    setNext("Voltar ao Início",function(){
+      if(window.__projectaGo)window.__projectaGo("inicio");else navTo("inicio");
+    });
+  }
+}
+btn.addEventListener("click",function(){if(action)action();setTimeout(refresh,450);});
+document.addEventListener("click",function(e){
+  if(e.target.closest&&e.target.closest("[data-nav]"))setTimeout(refresh,60);
+});
+var props=$("msPropsOut");
+if(props&&window.MutationObserver){
+  new MutationObserver(function(){refresh();}).observe(props,{childList:true,subtree:true});
+}
+/* validação inline: feedback imediato junto do campo, sem bloquear */
+var prompt=$("msPrompt"),hint=$("msPromptHint");
+function paintHint(){
+  if(!prompt||!hint)return;
+  var n=prompt.value.trim().length;
+  hint.textContent=n>=4
+    ?"Pronto. Toque em Gerar 3 propostas — editorial, comercial e experimental, com auditoria medida."
+    :"Um passo só: escreva o resultado em poucas palavras. Tipo, formato e data já vêm no padrão certo.";
+}
+if(prompt){
+  prompt.addEventListener("input",paintHint);
+  prompt.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key==="Enter"){var g=$("msGenerate");if(g)g.click();}
+  });
+  paintHint();
+}
+refresh();
+setTimeout(refresh,600);
+})();
+</script>
 </body>
 </html>
