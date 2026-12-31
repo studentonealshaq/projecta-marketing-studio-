@@ -102,3 +102,9 @@ Skill `velocidade-percebida-projecta` (9 regras @jorgedaweb, diretriz Shaq) vale
 Toda criação passa também por `design-profissional-anti-ia-projecta`: grade declarada, um acento só, fatos travados, prova real, auditoria medida de overflow/contraste/safe zone e anti-repetição. Falha no checklist volta para correção, nunca entrega com cara genérica de IA.
 
 Toda criação narrativa passa também por `loop-dopamina-projecta` (reel @ianagringa, diretriz Shaq 29/12/2026): apostas (personagem, risco, urgência reais), grande pergunta aberta antes de explicar, finta por contraste sem inventar fato e re-hook abrindo o próximo loop. Peça que entrega tudo no gancho/capa/legenda reprova no gate.
+
+## Swipemaxxing no motor (31/12/2026)
+Carrossel swipe usa `swipemaxxing-projecta` (método recriado de
+chacha95/swipemaxxing MIT; scripts originais não rodam): fato checado,
+mídia real licenciada antes do roteiro, 1 frase por slide, contact
+sheet, legenda com créditos. PROMPT MASTER e gates Projecta prevalecem.

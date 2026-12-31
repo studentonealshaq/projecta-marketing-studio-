@@ -57,3 +57,7 @@ Skill `velocidade-percebida-projecta` (9 regras @jorgedaweb, diretriz Shaq) entr
 
 ## Gate anti-cara-de-IA (29/12/2026)
 Toda criação passa também por `design-profissional-anti-ia-projecta`: grade declarada, um acento só, fatos travados, prova real, auditoria medida de overflow/contraste/safe zone e anti-repetição. Falha no checklist volta para correção, nunca entrega com cara genérica de IA.
+
+## Motion profissional (30/12/2026)
+
+Toda criação de vídeo/motion aplica a skill motion-profissional-projecta: vocabulário demonstrado em tela (easy, motion blur, pullback, parallax, match cut, track matte, wipe, glitch, mask reveal, split text, grain, glow, som sincronizado), escolhendo técnicas pela função de leitura, nunca empilhando efeito. Template no painel: Motion Profissional — vocabulário em tela.

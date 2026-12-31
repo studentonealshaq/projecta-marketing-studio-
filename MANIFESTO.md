@@ -12,6 +12,8 @@ Snapshot 29/12/2026. Status: o que está no painel, o que é referência e o que
 | velocidade-percebida-projecta | skill própria, 9 regras de velocidade percebida | privado | gate obrigatório |
 | design-profissional-anti-ia-projecta | skill própria, método recriado | privado | gate obrigatório |
 | loop-dopamina-projecta | skill própria, retenção em 4 passos (reel @ianagringa) | privado | gate obrigatório |
+| swipemaxxing-projecta | skill própria, carrossel foto+vídeo (método recriado de chacha95/swipemaxxing MIT, scripts não rodam) | privado | motor de conteúdo, template no estúdio |
+| motion-profissional-projecta | skill própria, vocabulário de motion demonstrado em tela (reel @lucas_ddesign) | privado | template no estúdio, gate de vídeo |
 | motor-conteudo-projecta / motor-muse-marketing | skills próprias | privado | ativas, publicação só com aprovação |
 | projecta-criativos / gate-qualidade-video | skills próprias | privado | ativas |
 | oil-motion-scroll / scrolltide-ai-studio / componentes-21st | padrões recriados de referências | ver abaixo | skills seguras próprias |
@@ -42,4 +44,4 @@ Snapshot 29/12/2026. Status: o que está no painel, o que é referência e o que
 
 ## Biblioteca no painel
 
-84 modelos identificáveis das referências e catálogo de recursos com origem/licença/compatibilidade declaradas na própria tela Explorar do painel. Onde não há evidência, o painel marca provável/desconhecida, sem inventar.
+86 modelos identificáveis das referências e catálogo de recursos com origem/licença/compatibilidade declaradas na própria tela Explorar do painel. Onde não há evidência, o painel marca provável/desconhecida, sem inventar.
