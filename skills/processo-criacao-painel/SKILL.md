@@ -128,3 +128,10 @@ Toda criação narrativa passa também por `loop-dopamina-projecta` (reel @ianag
 ## Motion profissional (30/12/2026)
 
 Toda criação de vídeo/motion aplica a skill motion-profissional-projecta: vocabulário demonstrado em tela (easy, motion blur, pullback, parallax, match cut, track matte, wipe, glitch, mask reveal, split text, grain, glow, som sincronizado), escolhendo técnicas pela função de leitura, nunca empilhando efeito. Template no painel: Motion Profissional — vocabulário em tela.
+
+## Open Generative (01/01/2027)
+
+Criação generativa de imagem/vídeo aplica `open-generative-projecta`: escolha de
+modelo por tarefa/custo, prompt estruturado, etapas com status honesto e fallback
+local (canvas PNG/WebM + pacote) quando não há provedor conectado pelo cofre.
+Template no painel: Open Generative — imagem e vídeo por modelo.

@@ -13,6 +13,7 @@ Snapshot 29/12/2026. Status: o que está no painel, o que é referência e o que
 | design-profissional-anti-ia-projecta | skill própria, método recriado | privado | gate obrigatório |
 | loop-dopamina-projecta | skill própria, retenção em 4 passos (reel @ianagringa) | privado | gate obrigatório |
 | swipemaxxing-projecta | skill própria, carrossel foto+vídeo (método recriado de chacha95/swipemaxxing MIT, scripts não rodam) | privado | motor de conteúdo, template no estúdio |
+| open-generative-projecta | skill própria, imagem/vídeo por modelo (método recriado de Anil-matcha/Open-Generative-AI MIT, código original e chave MuAPI em localStorage não entram) | privado | motor generativo, template no estúdio, fallback local sem chave |
 | motion-profissional-projecta | skill própria, vocabulário de motion demonstrado em tela (reel @lucas_ddesign) | privado | template no estúdio, gate de vídeo |
 | motor-conteudo-projecta / motor-muse-marketing | skills próprias | privado | ativas, publicação só com aprovação |
 | projecta-criativos / gate-qualidade-video | skills próprias | privado | ativas |

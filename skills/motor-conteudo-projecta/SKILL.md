@@ -108,3 +108,10 @@ Carrossel swipe usa `swipemaxxing-projecta` (método recriado de
 chacha95/swipemaxxing MIT; scripts originais não rodam): fato checado,
 mídia real licenciada antes do roteiro, 1 frase por slide, contact
 sheet, legenda com créditos. PROMPT MASTER e gates Projecta prevalecem.
+
+## Open Generative no motor (01/01/2027)
+Imagem/vídeo generativo usa `open-generative-projecta` (método recriado de
+Anil-matcha/Open-Generative-AI MIT; código original e chave MuAPI em localStorage
+não entram): modelo por tarefa, prompt estruturado com cinema controls, workflow
+plate→movimento→QA, fallback local honesto sem chave e geração paga só com cofre,
+custo confirmado e aprovação. Sem promessa de bypass de filtro.
